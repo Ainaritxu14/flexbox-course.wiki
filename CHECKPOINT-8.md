@@ -188,7 +188,7 @@ Esto significa que el valor de una variable declarada con const s el mismo dentr
     saludar = "dice Hola tambien";// error: Assignment to constant variable. 
 
 
-**## 3.¿Qué es una función de flecha?**
+## ** 3.¿Qué es una función de flecha?**
 
 Las funciones flecha permiten definir de manera compacta una función convencional. Si la función tiene solamente una sentencia que devuelve un valor, el uso de funciones flecha nos permite eliminar las llaves y la palabra return. Incluso utilizando parámetros también podemos ver mucho más reducido el código.
 
