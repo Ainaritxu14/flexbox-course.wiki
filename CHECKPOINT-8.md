@@ -267,7 +267,7 @@ Las funciones de flecha son útiles para acciones simples, especialmente las de 
 
 Más info y ejemplos en : https://didacticode.com/curso/curso-javascript-es6/leccion/javascript-es6-06-arrow-functions-funciones-flecha-2/  
 
-**## # 4.¿Qué es la deconstrucción de variables?**
+## **4.¿Qué es la deconstrucción de variables?**
 
 Es una expresión de JavaScript que permite desempacar valores de arreglos o propiedades de objetos en distintas variables. Es decir, podemos extraer datos de arreglos y objectos y asignarlos a variables.
 
@@ -321,7 +321,7 @@ let [saludo,,,nombre] = ["Hola", "Yo" , "soy", "Sarah"];
 console.log(saludo); // "Hola"
 console.log(nombre); // "Sarah"
 
-¿Qué acaba de suceder?
+**¿Qué acaba de suceder****?**
 Pon atención al lado izquierdo de la asignación de variables del arreglo. Observa que en lugar de tener solo una coma, tenemos tres. El separador de coma se utiliza para omitir valores en un arreglo. Por lo que, si deseas omitir un elemento en un arreglo, usa comas.
 Veamos otro ejemplo. Si queremos saltar el primer y tercer elemento de la lista. ¿Cómo lo haríamos?
 
@@ -360,7 +360,7 @@ Como puedes observar, obtenemos los mismos resultados.
 Más info y ejemplos:
 https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment
 
-**## 5.¿Qué hace el operador de extensión en JS?**
+## **5.¿Qué hace el operador de extensión en JS?**
 
 El operador spread en JavaScript es una sintaxis introducida en ECMAScript 6 (ES6) que te permite propagar los elementos de un iterable (como arrays, cadenas u objetos), en otro iterable o llamada a función.
 
@@ -449,7 +449,7 @@ console.log(copiedArray); // Output: [[1, 2, 3, 4, 99], 12]
 Más información y ejemplos:
 https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Classes/extends
 
-**6.¿Qué es la programación orientada a objetos?**
+## **6.¿Qué es la programación orientada a objetos?**
 
 En el mundo de la programación, la POO es un paradigma que ha ganado una gran popularidad en los últimos años debido a su capacidad para crear aplicaciones más robustas, flexibles y fáciles de mantener. Esta metodología de desarrollo se basa en la idea de que los programas se pueden organizar como una colección de objetos interconectados, cada uno con su propio conjunto de datos y funcionalidades.
 
