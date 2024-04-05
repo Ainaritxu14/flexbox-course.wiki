@@ -1,7 +1,7 @@
 
-CHECKPOINT 8
+# **CHECKPOINT 8**
 
-1.¿Qué tipo de bucles hay en JS?
+## **1.¿Qué tipo de bucles hay en JS?**
 
 Ahora, existen diferentes tipos de bucles en JavaScript: for, do while, while, for in, for of. Esta estructura de programación existe en la mayoría de lenguajes de programación. Los bucles ofrecen una forma rápida y sencilla de hacer algo repetidamente.
 
@@ -86,7 +86,7 @@ MÁS info y ejemplos :
 https://es.javascript.info/while-for
 
 
-2.¿Cuáles son las diferencias entre const, let y var?
+**2.¿Cuáles son las diferencias entre const, let y var?**
 Estas son las diferencias de Let, Var y Const. const : Nos permite declarar variables inmutables, osea no se puede cambiar. var y let : Nos permiten crear variables mutables que si se puede cambiar. var : Nos permite definir variables al alcanse de su función mas sercana, osea dentro de la función.
 
 Ámbito de var:
@@ -145,7 +145,8 @@ Esto significa que el valor de una variable declarada con const s el mismo dentr
     saludar = "dice Hola tambien";// error: Assignment to constant variable. 
 
 
-3.¿Qué es una función de flecha?
+**## 3.¿Qué es una función de flecha?**
+
 Las funciones flecha permiten definir de manera compacta una función convencional. Si la función tiene solamente una sentencia que devuelve un valor, el uso de funciones flecha nos permite eliminar las llaves y la palabra return. Incluso utilizando parámetros también podemos ver mucho más reducido el código.
 Hay otra sintaxis muy simple y concisa para crear funciones, que a menudo es mejor que las Expresiones de funciones.
 Se llama “funciones de flecha”, porque se ve así:
@@ -181,8 +182,10 @@ alert( double(3) ); // 6
 •	let sayHi = () => alert("¡Hola!");
 •	
 sayHi();
+
 Las funciones de flecha se pueden usar de la misma manera que las expresiones de función.
 Por ejemplo, para crear dinámicamente una función:
+
 let age = prompt("What is your age?", 18);
 let welcome = (age < 18) ?
   () => alert('¡Hola!') :
@@ -210,10 +213,11 @@ Las funciones de flecha son útiles para acciones simples, especialmente las de 
 
 Más info y ejemplos en : https://didacticode.com/curso/curso-javascript-es6/leccion/javascript-es6-06-arrow-functions-funciones-flecha-2/  
 
-4.¿Qué es la deconstrucción de variables?
+**## # 4.¿Qué es la deconstrucción de variables?**
 Es una expresión de JavaScript que permite desempacar valores de arreglos o propiedades de objetos en distintas variables. Es decir, podemos extraer datos de arreglos y objectos y asignarlos a variables.
 ¿Por qué es esto necesario?
 Imagina que queremos extraer datos de un arreglo. Anteriormente, ¿cómo se haría esto?
+
 let introduccion = ["Hola", "Yo" , "soy", "Sarah"];
 let saludo = introduccion[0];
 let nombre = introduccion[3];
@@ -248,8 +252,10 @@ console.log(saludo); // "Hola"
 console.log(pronombre); // "Yo"
 
 Observa que las variables se establecen de izquierda a derecha. Así que la primera variable obtiene el primer elemento del arreglo, la segunda variable obtiene el segundo elemento, y así sucesivamente.
+
 Omitiendo elementos en un Arreglo
 ¿Qué pasa si queremos obtener el primer y último elemento de nuestro arreglo en lugar del primero y el segundo, y queremos asignar solo dos variables? Esto también se puede hacer. Fíjate en el siguiente ejemplo:
+
 let [saludo,,,nombre] = ["Hola", "Yo" , "soy", "Sarah"];
 
 console.log(saludo); // "Hola"
@@ -258,6 +264,7 @@ console.log(nombre); // "Sarah"
 ¿Qué acaba de suceder?
 Pon atención al lado izquierdo de la asignación de variables del arreglo. Observa que en lugar de tener solo una coma, tenemos tres. El separador de coma se utiliza para omitir valores en un arreglo. Por lo que, si deseas omitir un elemento en un arreglo, usa comas.
 Veamos otro ejemplo. Si queremos saltar el primer y tercer elemento de la lista. ¿Cómo lo haríamos?
+
 let [,pronombre,,nombre] = ["Hola", "Yo" , "soy", "Sarah"];
 
 console.log(pronombre); // "Yo"
@@ -288,22 +295,27 @@ console.log(pronombre); // "I"
 Como puedes observar, obtenemos los mismos resultados.
 Más info y ejemplos:
 https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment
-5.¿Qué hace el operador de extensión en JS?
+
+**## 5.¿Qué hace el operador de extensión en JS?**
+
 El operador spread en JavaScript es una sintaxis introducida en ECMAScript 6 (ES6) que te permite propagar los elementos de un iterable (como arrays, cadenas u objetos), en otro iterable o llamada a función.
 Se denota con tres puntos «...» seguidos de una expresión o un iterable. El operador spread es una potente herramienta que proporciona una forma concisa y flexible de trabajar con datos en JavaScript.
 Puede utilizarse para concatenar arrays, crear copias superficiales de arrays, convertir cadenas en arrays de caracteres, fusionar o clonar objetos y pasar dinámicamente valores a funciones o constructores, entre otros casos de uso.
 El operador spread simplifica las operaciones complejas y permite un código más expresivo y eficiente. Esto lo convierte en una función muy popular entre los [desarrolladores de JavaScript](https://kinsta.com/es/blog/salario-desarrollador-java/).
 Sintaxis y Uso del Operador Spread de JavaScript
 Veamos algunos ejemplos de uso del operador spread con arrays, cadenas y objetos para ilustrar su sintaxis y uso.
+
 1. Concatenar Arrays
 Puedes utilizar el operador spread para distribuir los elementos de un array en otro array. Esto es especialmente útil para concatenar arrays o crear una copia superficial de una array.
 Ejemplo:
+
 const arr1 = [1, 2, 3];
 const arr2 = [4, 5, 6];
 
 // Concatenate arrays using spread operator
 const concatenatedArr = [...arr1, ...arr2];
 console.log(concatenatedArr); // Output: [1, 2, 3, 4, 5, 6]
+
 2. Extendiendo Cadenas de Texto
 Puedes utilizar el operador spread para desglosar los caracteres de una cadena en un array. Esto es útil para convertir una cadena en un array de caracteres, que puede manipularse o combinarse con otros arrays utilizando métodos de array.
 Ejemplo:
@@ -356,7 +368,8 @@ console.log(copiedArray); // Output: [[1, 2, 3, 4, 99], 12]
 Más información y ejemplos:
 https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Classes/extends
 
-6.¿Qué es la programación orientada a objetos?
+**6.¿Qué es la programación orientada a objetos?**
+
 En el mundo de la programación, la POO es un paradigma que ha ganado una gran popularidad en los últimos años debido a su capacidad para crear aplicaciones más robustas, flexibles y fáciles de mantener. Esta metodología de desarrollo se basa en la idea de que los programas se pueden organizar como una colección de objetos interconectados, cada uno con su propio conjunto de datos y funcionalidades.
 
 La Programación Orientada a Objetos (POO) es un [paradigma de programación](https://profile.es/blog/que-son-los-paradigmas-de-programacion/), es decir, un modelo o un estilo de programación que nos da unas guías sobre cómo trabajar con él. Se basa en el concepto de clases y objetos. Este tipo de programación se utiliza para estructurar un programa de software en piezas simples y reutilizables de planos de código (clases) para crear instancias individuales de objetos. 
@@ -470,6 +483,7 @@ function falloCallback(error) {
 
 crearArchivoAudioAsync(audioConfig, exitoCallback, falloCallback);
 ... las funciones modernas devuelven un objeto promise al que puedes adjuntar funciones de retorno (callbacks). Si crearArchivoAudioAsync fuera escrita de manera tal que devuelva un objeto promise, usarla sería tan simple como esto:
+
 JSCopy to Clipboard
 crearArchivoAudioAsync(audioConfig).then(exitoCallback, falloCallback);
 Lo cual es la versión corta de:
@@ -480,6 +494,7 @@ promesa.then(exitoCallback, falloCallback);
 [Promesas encadenadas](https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Global_Objects/Promise#promesas_encadenadas)
 Los métodos [Promise.prototype.then()](https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Global_Objects/Promise/then), [Promise.prototype.catch()](https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Global_Objects/Promise/catch) y [Promise.prototype.finally()](https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Global_Objects/Promise/finally) se utilizan para asociar una acción posterior con una promesa que se establece.
 El método .then() toma hasta dos argumentos; el primer argumento es una función de devolución de llamada (callback) para el caso resuelto de la promesa, y el segundo argumento es una función de devolución de llamada para el caso rechazado. Cada .then() devuelve un objeto de promesa recién generado, que opcionalmente se puede usar para encadenar; por ejemplo:
+
 JSCopy to Clipboard
 const myPromise = new Promise((resolve, reject) => {
   setTimeout(() => {
@@ -491,19 +506,25 @@ myPromise
   .then(handleResolvedA, handleRejectedA)
   .then(handleResolvedB, handleRejectedB)
   .then(handleResolvedC, handleRejectedC);
+
 El procesamiento continúa hasta el siguiente eslabón de la cadena incluso cuando .then() carece de una función de devolución de llamada que devuelve un objeto Promise. Por lo tanto, una cadena puede omitir con seguridad cada función de devolución de llamada de rechazo hasta el .catch() final.
 Manejar una promesa rechazada en cada .then() tiene consecuencias más adelante en la cadena de promesas. A veces no hay otra opción, porque un error debe manejarse de inmediato. En tales casos, debemos generar un error de algún tipo para mantener el estado de error en la cadena. Por otro lado, en ausencia de una necesidad inmediata, es más sencillo omitir el manejo de errores hasta una sentencia .catch() final. Un .catch() es realmente solo un .then() sin una ranura de argumento para una función de devolución de llamada para el caso en que se resuelva la promesa.
 
 Más info y ejemplos en : https://www.arsys.es/blog/promesas-javascript 
-8.¿Qué hacen async y await por nosotros?
+
+**8.¿Qué hacen async y await por nosotros?**
+
 Lo que hacen async y await en JavaScript es añadir transparencia en la forma en la que se ejecuta el código de cara al usuario, simulando ser síncrono para facilitarnos la lectura
 Ten presente que la función de la promesa no cambia cuando utilizamos estas palabras clave. Es decir, el código que la hace posible no se modifica y se mantiene asíncrono. Lo que hacen async y await en JavaScript es añadir transparencia en la forma en la que se ejecuta el código de cara al usuario, simulando ser síncrono para facilitarnos la lectura. A continuación, te explicamos exactamente qué hacen las palabras clave async y await en JavaScript.
 async
 La palabra clave async en JavaScript se utiliza en una función para envolver el contenido de la función en una promesa.
+
 await
 La palabra clave await en JavaScript nos permite definir una sección de la función a la cual el resto del código debe esperar. Es decir, con await definimos que el código restante de la función debe esperar a que esta sección se resuelva. Por ello, a nuestros ojos, el código se ejecutará de forma síncrona en la terminal. Si no utilizamos await en una función asincrónica, seguramente el código se ejecutará en desorden, pues el programa continuaría leyendo mientras espera al resultado de una función no inmediata.
+
 ¿Cómo utilizar async y await en JavaScript?
 Para ejemplificar cómo utilizar async y await en JavaScript, te ponemos un ejemplo. Suponsamos que tenemos la siguiente función doYouLoveMe, que guarda una promesa con el método setTimeout:
+
 function doYouLoveMe (name) {
 return new Promise (function (resolve, reject) {
 console.log (‘Let me think about it…’)
@@ -516,7 +537,9 @@ reject (‘Sorry but no…’)
 }, 1000)
 })
 }
+
 Ahora, queremos gestionar esta promesa utilizando el método then. Esta define qué sucederá cuando la promesa salga bien y cuando la promesa salga mal:
+
 function loveChecker () {
 doYouLoveMe (‘Alberto’).then (response => {
 console.log (‘Alberto’, response)
@@ -529,7 +552,9 @@ console.log (‘Frodo’, response)
 console.error (‘Frodo’, error)
 })
 }
+
 Entonces, async y await en JavaScript nos permiten reformular nuestro código asíncrono para que parezca ser síncrono a nuestros ojos. Teniendo esto en cuenta, la sintaxis de la función loveChecker se transformaría de la siguiente manera utilizando las keywords async y await:
+
 async function loveChecker () {
 try {
 let response = await doYouLoveMe (‘Alberto’)
@@ -544,10 +569,14 @@ console.log (‘Frodo’, response)
 console.error (‘Frodo’, error)
 }
 }
+
 Puedes advertir que lo primero que debemos hacer es insertar la palabra clave async antes de nuestra función asíncrona. Esto hará que la función esté envuelta en una promesa. Luego, hacemos que la respuesta se guarde en una variable. Es allí donde colocamos el await. En este caso, esta palabra clave está haciendo que el código espere a la resolución de la función doYouLoveMe.
 Entonces, antes de ejecutar el console.log de la promesa original, debemos insertar algo como lo siguiente:
+
 let response = await doYouLoveMe (‘Alberto’)
+
 Esta línea de código reemplaza el método then de la promesa original.
 A la práctica de lograr que el lenguaje haga cosas por nosotros usando ciertas palabras se le llama sugar syntax. En este caso, estamos haciendo sugar syntax porque utilizamos la palabra async para hacer que el lenguaje envuelva el contenido en una promesa de manera interna. 
+
 Más info y ejemplos:
 https://www.aluracursos.com/blog/asyncawait-en-javascript-que-es-y-cuando-usar-programacion-asincrona
